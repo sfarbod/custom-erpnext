@@ -1,5 +1,5 @@
 
-FROM frappe/erpnext:v16.51.1
+FROM frappe/erpnext:v16.53.0
 
 # user main
 USER root
@@ -32,21 +32,21 @@ WORKDIR /home/frappe/frappe-bench
 COPY apps.json /home/frappe/frappe-bench/apps.v16.json
 
 # hrms
-RUN bench get-app --branch v16.51.0 --skip-assets https://github.com/frappe/hrms
-RUN bench get-app --branch v5.6.0 https://github.com/sfarbod/ERPNext_Extensions
-RUN bench get-app --branch v2.0.2 https://github.com/sfarbod/persian_calendar_ERPNext
+RUN bench get-app --branch v16.53.0 --skip-assets https://github.com/frappe/hrms
+RUN bench get-app --branch v5.6.30 https://github.com/sfarbod/ERPNext_Extensions
+RUN bench get-app --branch v2.1.0 https://github.com/sfarbod/persian_calendar_ERPNext
 RUN bench get-app --branch develop --skip-assets https://github.com/frappe/telephony
 RUN bench get-app --branch version-16 --skip-assets https://github.com/frappe/payments
-RUN bench get-app --branch v1.31.0 --skip-assets https://github.com/frappe/helpdesk
-RUN bench get-app --branch v2.66.0 --skip-assets https://github.com/frappe/lms
-RUN bench get-app --branch v3.15.0  https://github.com/frappe/insights
+RUN bench get-app --branch v1.31.1 --skip-assets https://github.com/frappe/helpdesk
+RUN bench get-app --branch v2.68.0 --skip-assets https://github.com/frappe/lms
+RUN bench get-app --branch v3.15.1  https://github.com/frappe/insights
 RUN bench get-app --branch v3.4.0 --skip-assets https://github.com/frappe/wiki
-RUN bench get-app --branch v1.5.4 --skip-assets https://github.com/frappe/lending
+RUN bench get-app --branch v16.7.1 --skip-assets https://github.com/frappe/lending
 #RUN bench get-app --branch develop --skip-assets https://github.com/frappe/drive || true
-RUN bench get-app --branch v3.0.0  --skip-assets https://github.com/The-Commit-Company/raven
+RUN bench get-app --branch v3.2.0  --skip-assets https://github.com/The-Commit-Company/raven
 RUN bench get-app --branch main  --skip-assets https://github.com/erenaydin-t/dms
 RUN bench get-app --branch main  --skip-assets https://github.com/erenaydin-t/office_automation
-RUN bench get-app --branch v1.81.1 --skip-assets https://github.com/frappe/crm
+RUN bench get-app --branch v1.90.0 --skip-assets https://github.com/frappe/crm
 RUN bench get-app --branch main https://gitlab.milanpars.com/salami/kariyahesab_integration
 USER root
 
