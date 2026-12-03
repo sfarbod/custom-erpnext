@@ -6,14 +6,14 @@
   
    {
     "url": "https://github.com/sfarbod/ERPNext_Extensions",
-    "branch": "v5.8.0"
+    "branch": "v5.8.12"
   }
   
   ,
   
    {
     "url": "https://github.com/sfarbod/persian_calendar_ERPNext",
-    "branch": "v2.1.3"
+    "branch": "v2.1.4"
   }
    ,
    {
@@ -76,5 +76,11 @@
    {
     "url": "https://gitlab.milanpars.com/salami/kariyahesab_integration",
     "branch": "main"
+  } 
+
+ ,
+   {
+    "url": "https://github.com/erenaydin-t/WmsErp",
+    "branch": "wmserp_picking-v0.9.1"
   } 
 ]

@@ -33,8 +33,8 @@ COPY apps.json /home/frappe/frappe-bench/apps.v16.json
 
 # hrms
 RUN bench get-app --branch v16.60.0 --skip-assets https://github.com/frappe/hrms
-RUN bench get-app --branch v5.8.0 https://github.com/sfarbod/ERPNext_Extensions
-RUN bench get-app --branch v2.1.3 https://github.com/sfarbod/persian_calendar_ERPNext
+RUN bench get-app --branch v5.8.12 https://github.com/sfarbod/ERPNext_Extensions
+RUN bench get-app --branch v2.1.4 https://github.com/sfarbod/persian_calendar_ERPNext
 RUN bench get-app --branch develop --skip-assets https://github.com/frappe/telephony
 RUN bench get-app --branch version-16 --skip-assets https://github.com/frappe/payments
 RUN bench get-app --branch v16.1.0 --skip-assets https://github.com/frappe/helpdesk
@@ -48,6 +48,7 @@ RUN bench get-app --branch main  --skip-assets https://github.com/erenaydin-t/dm
 RUN bench get-app --branch main  --skip-assets https://github.com/erenaydin-t/office_automation
 RUN bench get-app --branch v16.1.0 --skip-assets https://github.com/frappe/crm
 RUN bench get-app --branch main https://gitlab.milanpars.com/salami/kariyahesab_integration
+RUN bench get-app --branch wmserp_picking-v0.9.1 https://github.com/erenaydin-t/WmsErp
 USER root
 
 RUN /home/frappe/frappe-bench/env/bin/pip install --no-cache-dir \
