@@ -37,7 +37,7 @@ RUN bench get-app --branch v5.8.40 https://github.com/sfarbod/ERPNext_Extensions
 RUN bench get-app --branch v2.1.5 https://github.com/sfarbod/persian_calendar_ERPNext
 RUN bench get-app --branch develop --skip-assets https://github.com/frappe/telephony
 RUN bench get-app --branch version-16 --skip-assets https://github.com/frappe/payments
-RUN bench get-app --branch v16.3.0 --skip-assets https://github.com/frappe/helpdesk
+RUN bench get-app --branch v16.4.0 --skip-assets https://github.com/frappe/helpdesk
 RUN bench get-app --branch v16.8.0 --skip-assets https://github.com/frappe/lms
 RUN bench get-app --branch v3.52.1  https://github.com/frappe/insights
 RUN bench get-app --branch v3.7.0 --skip-assets https://github.com/frappe/wiki
