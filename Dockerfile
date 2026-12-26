@@ -1,5 +1,5 @@
 
-FROM frappe/erpnext:v16.64.0
+FROM frappe/erpnext:v16.64.1
 
 # user main
 USER root
@@ -32,8 +32,8 @@ WORKDIR /home/frappe/frappe-bench
 COPY apps.json /home/frappe/frappe-bench/apps.v16.json
 
 # hrms
-RUN bench get-app --branch v16.61.0 --skip-assets https://github.com/frappe/hrms
-RUN bench get-app --branch v5.8.28 https://github.com/sfarbod/ERPNext_Extensions
+RUN bench get-app --branch v16.62.0 --skip-assets https://github.com/frappe/hrms
+RUN bench get-app --branch v5.8.40 https://github.com/sfarbod/ERPNext_Extensions
 RUN bench get-app --branch v2.1.5 https://github.com/sfarbod/persian_calendar_ERPNext
 RUN bench get-app --branch develop --skip-assets https://github.com/frappe/telephony
 RUN bench get-app --branch version-16 --skip-assets https://github.com/frappe/payments
