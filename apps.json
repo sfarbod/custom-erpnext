@@ -6,7 +6,7 @@
   
    {
     "url": "https://github.com/sfarbod/ERPNext_Extensions",
-    "branch": "v5.8.40"
+    "branch": "v5.9.4"
   }
   
   ,
@@ -39,7 +39,7 @@
    ,
    {
     "url": "https://github.com/frappe/insights",
-    "branch": "v3.52.1"
+    "branch": "v3.52.2"
   }
     ,
    {
@@ -54,7 +54,7 @@
      ,
    {
     "url": "https://github.com/The-Commit-Company/raven",
-    "branch": "v3.2.0"
+    "branch": "v3.3.0"
   }
      ,
    {
